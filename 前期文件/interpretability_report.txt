@@ -1,0 +1,82 @@
+基于可解释机器学习的卒中后认知障碍评估研究
+============================================================
+
+1. 综合特征重要性分析
+------------------------------------------------------------
+基于Random Forest、Logistic回归和XGBoost的综合特征重要性排名:
+
+1. t5a: 综合得分=1.0000
+2. score6: 综合得分=0.6316
+3. gaze_segment_count1: 综合得分=0.4900
+4. score4: 综合得分=0.4884
+5. gaze_segment_count2: 综合得分=0.3266
+6. t5b: 综合得分=0.3221
+7. score5: 综合得分=0.3005
+8. longest_length3: 综合得分=0.2883
+9. longest_point_count3: 综合得分=0.2580
+10. valid_ratio1: 综合得分=0.2444
+11. score7: 综合得分=0.2400
+12. total_points4: 综合得分=0.2138
+13. total_points5: 综合得分=0.2100
+14. overall_max_acceleration4: 综合得分=0.2069
+15. t2b: 综合得分=0.1926
+16. gaze_longest_point_count3: 综合得分=0.1925
+17. overall_avg_speed5: 综合得分=0.1924
+18. t1b: 综合得分=0.1894
+19. gaze_valid_ratio5: 综合得分=0.1834
+20. score2: 综合得分=0.1779
+21. longest_length5: 综合得分=0.1778
+22. longest_max_acceleration3: 综合得分=0.1689
+23. age: 综合得分=0.1667
+24. gaze_longest_avg_speed2: 综合得分=0.1620
+25. gaze_total_points1: 综合得分=0.1595
+26. longest_avg_speed5: 综合得分=0.1592
+27. longest_avg_speed1: 综合得分=0.1589
+28. gaze_overall_avg_acceleration5: 综合得分=0.1577
+29. gaze_longest_max_acceleration2: 综合得分=0.1521
+30. longest_point_count5: 综合得分=0.1481
+
+3. 排列重要性分析
+------------------------------------------------------------
+基于排列方法的特征重要性排名:
+
+1. age: 0.0000 ± 0.0000
+2. gaze_valid_ratio3: 0.0000 ± 0.0000
+3. gaze_longest_avg_acceleration2: 0.0000 ± 0.0000
+4. gaze_longest_avg_speed2: 0.0000 ± 0.0000
+5. gaze_longest_point_count2: 0.0000 ± 0.0000
+6. gaze_longest_length2: 0.0000 ± 0.0000
+7. gaze_overall_max_acceleration2: 0.0000 ± 0.0000
+8. gaze_overall_avg_acceleration2: 0.0000 ± 0.0000
+9. gaze_overall_avg_speed2: 0.0000 ± 0.0000
+10. gaze_total_points2: 0.0000 ± 0.0000
+11. gaze_segment_count2: 0.0000 ± 0.0000
+12. gaze_valid_ratio2: 0.0000 ± 0.0000
+13. gaze_longest_max_acceleration1: 0.0000 ± 0.0000
+14. gaze_longest_avg_acceleration1: 0.0000 ± 0.0000
+15. gaze_longest_avg_speed1: 0.0000 ± 0.0000
+16. gaze_longest_point_count1: 0.0000 ± 0.0000
+17. gaze_longest_length1: 0.0000 ± 0.0000
+18. gaze_overall_max_acceleration1: 0.0000 ± 0.0000
+19. gaze_overall_avg_acceleration1: 0.0000 ± 0.0000
+20. gaze_overall_avg_speed1: 0.0000 ± 0.0000
+21. gaze_total_points1: 0.0000 ± 0.0000
+22. gaze_segment_count1: 0.0000 ± 0.0000
+23. gaze_valid_ratio1: 0.0000 ± 0.0000
+24. longest_max_acceleration5: 0.0000 ± 0.0000
+25. longest_avg_acceleration5: 0.0000 ± 0.0000
+26. longest_avg_speed5: 0.0000 ± 0.0000
+27. longest_point_count5: 0.0000 ± 0.0000
+28. longest_length5: 0.0000 ± 0.0000
+29. overall_max_acceleration5: 0.0000 ± 0.0000
+30. overall_avg_acceleration5: 0.0000 ± 0.0000
+
+4. 特征类型分析
+------------------------------------------------------------
+不同类型特征的平均重要性:
+
+任务时间: 平均综合得分=0.1869, 特征数=15
+量表得分: 平均综合得分=0.2966, 特征数=7
+手部运动: 平均综合得分=0.0897, 特征数=50
+眼动特征: 平均综合得分=0.0962, 特征数=55
+基本信息: 平均综合得分=0.0848, 特征数=3

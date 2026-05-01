@@ -1,0 +1,48 @@
+基于特征选择的卒中后认知障碍多模态评估研究
+============================================================
+
+样本总数: 30
+原始特征数: 130
+
+特征选择方法性能汇总:
+
+method  n_features  best_cv  best_test
+  原始特征         130     0.77        1.0
+  方差阈值         130     0.77        1.0
+   F检验          30     0.87        1.0
+   RFE          30     0.96        1.0
+  基于模型          65     0.92        1.0
+
+RFE特征排名:
+
+                       feature  ranking
+            overall_avg_speed1        1
+           gaze_segment_count1        1
+            gaze_total_points1        1
+             gaze_valid_ratio5        1
+            longest_avg_speed1        1
+gaze_overall_avg_acceleration1        1
+               longest_length1        1
+          gaze_longest_length1        1
+     gaze_longest_point_count1        1
+          longest_point_count3        1
+             gaze_valid_ratio2        1
+           gaze_segment_count2        1
+            gaze_total_points2        1
+gaze_overall_avg_acceleration2        1
+                        score6        1
+                        score5        1
+                        score4        1
+                        score3        1
+                 total_points3        1
+            longest_avg_speed4        1
+       gaze_overall_avg_speed3        1
+            gaze_total_points3        1
+             gaze_valid_ratio3        1
+                           t2b        1
+     longest_avg_acceleration2        1
+                           t5a        1
+                           t5b        1
+                           t6b        1
+               longest_length2        1
+               longest_length5        1
